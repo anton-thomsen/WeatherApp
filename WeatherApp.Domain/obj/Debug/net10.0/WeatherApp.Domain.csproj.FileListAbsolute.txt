@@ -1,0 +1,11 @@
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\bin\Debug\net10.0\WeatherApp.Domain.deps.json
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\bin\Debug\net10.0\WeatherApp.Domain.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\bin\Debug\net10.0\WeatherApp.Domain.pdb
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.AssemblyInfoInputs.cache
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.AssemblyInfo.cs
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.csproj.CoreCompileInputs.cache
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\refint\WeatherApp.Domain.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\WeatherApp.Domain.pdb
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Domain\obj\Debug\net10.0\ref\WeatherApp.Domain.dll

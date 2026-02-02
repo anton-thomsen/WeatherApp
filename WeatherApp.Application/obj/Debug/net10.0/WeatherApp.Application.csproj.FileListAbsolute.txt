@@ -1,0 +1,15 @@
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\bin\Debug\net10.0\WeatherApp.Application.deps.json
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\bin\Debug\net10.0\WeatherApp.Application.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\bin\Debug\net10.0\WeatherApp.Application.pdb
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\bin\Debug\net10.0\WeatherApp.Domain.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\bin\Debug\net10.0\WeatherApp.Domain.pdb
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.csproj.AssemblyReference.cache
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.AssemblyInfoInputs.cache
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.AssemblyInfo.cs
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.csproj.CoreCompileInputs.cache
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherA.DE79DB7F.Up2Date
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\refint\WeatherApp.Application.dll
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\WeatherApp.Application.pdb
+C:\Nexus\10_Dev\WeatherApplication\WeatherApp.Application\obj\Debug\net10.0\ref\WeatherApp.Application.dll
